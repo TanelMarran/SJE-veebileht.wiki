@@ -1,0 +1,5 @@
+Millised raskused on tekkinud?
+Üks raskustest on tööjaotuse välja selgitamine. Kuna vaid üks meist on HTML'iga lähiminevikus aktiivselt tegelenud, siis on väga keeruline aru saada mida üldse teha tuleb ja siis veel pakkuda välja selline tööjaotus, et kõigil oleks võrdselt tööd ja keegi ei jääks teise taha ootama. Otsustasime teha portfooliolehe, kus navigatsioonimenüü abiga saab vaadata kõigi kolme meeskonnaliikme isiklikku portfooliot. Praegu on tööjaotus järgmine:
+1. Jaanus kirjutab CSS'is veebilehe elementide stiilid (tekstiväljad, tabelid jms)
+2. Renee aitab CSS'i kirjutamisel ning lisaks tagab, et kõik lehed oleksid loetavad ja hästi vormistatud, hoolimata akna suurusest (kas veebileht on lahti telefonis, arvutis jne)
+3. Tanel loob navigatsioonimenüü ning kinnitab selle igale portfooliolehele. 
